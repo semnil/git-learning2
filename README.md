@@ -1,2 +1,5 @@
-# git-learning
-This is a repository for studying git and github.
+# git-learning2
+
+[日本語](README.ja.md)
+
+Practice Git and GitHub with the [branch exercise](operation.md).
